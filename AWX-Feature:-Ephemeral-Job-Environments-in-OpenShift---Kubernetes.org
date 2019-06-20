@@ -1,0 +1,3 @@
+*** Criteria
+
+- [ ] Do not allow attaching a Credential to a Traditional or Isolated Instance Group
